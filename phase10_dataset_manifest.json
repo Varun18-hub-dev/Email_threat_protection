@@ -1,0 +1,101 @@
+{
+  "_metadata": {
+    "title": "Phase 10 Comprehensive Dataset Governance & Provenance Manifest",
+    "project": "SIH26106",
+    "generated_at": "2026-10-18T17:15:00Z",
+    "status": "FROZEN_CANDIDATE_BASELINE"
+  },
+  "corpora": {
+    "meajor_v2": {
+      "name": "MeAJOR: Merged email Assets from Joint Open-source Repositories v2.0",
+      "doi": "10.5281/zenodo.18471483",
+      "license": "Creative Commons Attribution 4.0 International (CC-BY-4.0)",
+      "file": "backend/data/raw/meajor_cleaned_preprocessed.parquet.gzip",
+      "file_bytes": 86278230,
+      "sha256": "4bafeeb4bf3000676451e06fa5ec874d6182ad0e8fa79ee00fbe9d6fbb6b69cf",
+      "sources_used": {
+        "trec5": "Training legitimate (250) and training phishing (250) + held-out splits",
+        "trec6": "Completely untouched out-of-domain evaluation benchmark (250 benign, 250 phishing)"
+      }
+    },
+    "enron_corporate": {
+      "name": "Phishing Email Curated Datasets - Enron Corporate Email Corpus",
+      "doi": "10.5281/zenodo.8339691",
+      "license": "Creative Commons Attribution 4.0 International (CC-BY-4.0)",
+      "file": "backend/data/raw/Enron.csv",
+      "file_bytes": 44837129,
+      "sha256": "8be3fe0fa3f6797a224a91eb8f121df4a61329aeb6fb1340156bb91f1ad630c7",
+      "usage": "250 legitimate corporate communications for training + 250 untouched held-out evaluation"
+    },
+    "nigerian_fraud_corpus": {
+      "name": "Nigerian 419 Fraud Email Corpus",
+      "provenance": "Clair / University of Michigan 419 Corpus (Zenodo / Kaggle archive)",
+      "license": "Open Data / Public Domain Research",
+      "file": "backend/data/raw/Nigerian_Fraud.csv",
+      "file_bytes": 9192393,
+      "sha256": "3cb33890c91ba5f2ce164bfa9be215aa6fcf0d36c28f1170d7eb59635df07dfa",
+      "usage": "Historical advance-fee fraud training and held-out test (350 train / 75 val / 75 test)"
+    },
+    "independent_corporate_bec": {
+      "name": "SIH26106 Curated Independent Corporate BEC Scenarios",
+      "provenance": "FBI IC3 Threat Bulletins & Enterprise Incident Response Case Studies",
+      "campaigns": [
+        "urgent_executive_wire_redirection",
+        "payroll_direct_deposit_modification",
+        "vendor_invoice_remittance_alteration",
+        "executive_directive_gift_card_exfiltration",
+        "confidential_acquisition_settlement"
+      ],
+      "sample_count": 10,
+      "label": "bec"
+    },
+    "independent_benign_finance": {
+      "name": "SIH26106 Curated Benign Enterprise Financial Controls",
+      "provenance": "Authentic enterprise transactional correspondence (redacted)",
+      "campaigns": [
+        "corporate_amex_billing_statements",
+        "approved_purchase_orders_net30",
+        "workday_payroll_slips",
+        "vendor_nda_countersignature",
+        "aws_monthly_tax_invoices",
+        "employee_festive_gift_vouchers"
+      ],
+      "sample_count": 6,
+      "label": "legitimate"
+    },
+    "live_commercial_notifications": {
+      "name": "Live Commercial Notification Streams (OAuth Connected Mailboxes)",
+      "provenance": "Real user mailbox synchronization streams (JioHome, LinkedIn, ICICI, Swiggy, Google Cloud, Uber, GitHub)",
+      "sample_count": 7,
+      "label": "legitimate"
+    }
+  },
+  "partitions": {
+    "clean_train": {
+      "file": "backend/data/processed/clean_train.json",
+      "total_samples": 1050,
+      "class_distribution": {"legitimate": 350, "phishing": 350, "bec": 350},
+      "sha256": "3a03d09a25381d6d1b6cf1b41da268571faef356c9a35e4e790d9396eb12cb69"
+    },
+    "clean_val": {
+      "file": "backend/data/processed/clean_val.json",
+      "total_samples": 225,
+      "class_distribution": {"legitimate": 75, "phishing": 75, "bec": 75},
+      "sha256": "8d38865f32a79ea0b1fe9119c12b7a97ea9451965bb74a00539c945155694291"
+    },
+    "clean_test": {
+      "file": "backend/data/processed/clean_test.json",
+      "total_samples": 225,
+      "class_distribution": {"legitimate": 75, "phishing": 75, "bec": 75},
+      "sha256": "16d0046bcfaf7a3b3aa89ae79a2f6feaa0fb789ef64ce74495ae945f32777477"
+    }
+  },
+  "split_manifest": {
+    "file": "backend/train_eval/group_aware_split_manifest.json",
+    "clustering_algorithm": "Graph Connected Components on Jaccard Bigram Token Similarity (Threshold=0.45)",
+    "total_samples": 1500,
+    "total_clusters": 1306,
+    "multi_split_clusters": 0,
+    "reassigned_records": 692
+  }
+}

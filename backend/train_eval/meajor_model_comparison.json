@@ -1,0 +1,50 @@
+{
+  "evaluation_timestamp": "2026-10-18T12:25:56Z",
+  "dataset": "MeAJOR v2.0 (Zenodo 18471483)",
+  "split_method": "Cross-Source Leak-Free (Train: trec5, Test: trec7)",
+  "test_sample_count": 600,
+  "test_class_distribution": {
+    "benign_0": 300,
+    "phishing_1": 300
+  },
+  "models": {
+    "tfidf_logistic_regression": {
+      "accuracy": 0.71,
+      "precision": 0.6667,
+      "recall": 0.84,
+      "f1_score": 0.7434,
+      "pr_auc": 0.7499,
+      "false_positive_rate_on_legitimate": 0.42,
+      "confusion_matrix": {
+        "tn": 174,
+        "fp": 126,
+        "fn": 48,
+        "tp": 252
+      },
+      "latency_ms": {
+        "mean": 0.19,
+        "median": 0.0,
+        "p95": 0.88
+      }
+    },
+    "existing_distilbert": {
+      "accuracy": 0.5217,
+      "precision": 0.5149,
+      "recall": 0.75,
+      "f1_score": 0.6106,
+      "pr_auc": 0.5001,
+      "false_positive_rate_on_legitimate": 0.7067,
+      "confusion_matrix": {
+        "tn": 88,
+        "fp": 212,
+        "fn": 75,
+        "tp": 225
+      },
+      "latency_ms": {
+        "mean": 440.2,
+        "median": 421.27,
+        "p95": 569.82
+      }
+    }
+  }
+}

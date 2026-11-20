@@ -1,0 +1,25 @@
+From: "David Chen" <david.chen@enterprise-corp.com>
+To: "Sarah Jenkins" <sarah.jenkins@enterprise-corp.com>
+Subject: Q3 Cloud Infrastructure Architecture Review
+Date: Fri, 15 Oct 2026 14:22:10 +0000
+Message-ID: <msg-legit-001@enterprise-corp.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Received: from mail-server.enterprise-corp.com (mail-server.enterprise-corp.com [8.8.8.8])
+        by mx.enterprise-corp.com with ESMTP id abc123
+Authentication-Results: mx.enterprise-corp.com;
+        spf=pass (enterprise-corp.com: domain designates 8.8.8.8 as permitted sender) smtp.mailfrom=david.chen@enterprise-corp.com;
+        dkim=pass header.i=@enterprise-corp.com;
+        dmarc=pass (p=REJECT) header.from=enterprise-corp.com
+
+Hi Sarah,
+
+Following up on our sprint review, the updated AWS migration architecture proposal is ready for your team's review.
+All services have been configured with Terraform and security group rules adhere to our zero-trust baseline.
+
+Let's discuss during Monday's engineering sync.
+
+Best regards,
+David Chen
+Principal Systems Architect
+Enterprise Corp

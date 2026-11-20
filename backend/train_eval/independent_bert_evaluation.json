@@ -1,0 +1,81 @@
+{
+  "model_version": "custom-fine-tuned-ml_artifacts",
+  "is_fallback": false,
+  "test_samples_count": 120,
+  "classes": [
+    "legitimate",
+    "phishing",
+    "bec"
+  ],
+  "class_distribution": {
+    "legitimate": 40,
+    "phishing": 40,
+    "bec": 40
+  },
+  "macro_metrics": {
+    "accuracy": 0.9833,
+    "precision": 0.9837,
+    "recall": 0.9833,
+    "f1_score": 0.9832
+  },
+  "weighted_metrics": {
+    "f1_score": 0.9832
+  },
+  "false_positive_rate_on_legitimate": 0.05,
+  "per_class_metrics": {
+    "legitimate": {
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1_score": 0.9744,
+      "pr_auc": 0.9848,
+      "support": 40
+    },
+    "phishing": {
+      "precision": 0.9756,
+      "recall": 1.0,
+      "f1_score": 0.9877,
+      "pr_auc": 0.9612,
+      "support": 40
+    },
+    "bec": {
+      "precision": 0.9756,
+      "recall": 1.0,
+      "f1_score": 0.9877,
+      "pr_auc": 1.0,
+      "support": 40
+    }
+  },
+  "confusion_matrix": {
+    "classes": [
+      "legitimate",
+      "phishing",
+      "bec"
+    ],
+    "matrix": [
+      [
+        38,
+        1,
+        1
+      ],
+      [
+        0,
+        40,
+        0
+      ],
+      [
+        0,
+        0,
+        40
+      ]
+    ]
+  },
+  "latency_profile_cpu": {
+    "mean_latency_ms": 375.17,
+    "median_latency_ms": 385.73,
+    "p95_latency_ms": 450.56,
+    "min_latency_ms": 259.23,
+    "max_latency_ms": 702.17,
+    "hardware": "CPU (PyTorch TorchScript / Onnx / PyTorch C++ backend, zero GPU required)"
+  },
+  "timestamp": "2026-10-17T14:57:50Z"
+}

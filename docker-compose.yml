@@ -1,0 +1,78 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: sih26106_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: secure_postgres_password
+      POSTGRES_DB: email_threat_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: sih26106_backend
+    restart: always
+    environment:
+      - DATABASE_URL=postgresql://postgres:secure_postgres_password@db:5432/email_threat_db
+      - ENVIRONMENT=production
+      - DEBUG=False
+      - MONITORING_DEFAULT_INTERVAL_MINUTES=15
+      - ENABLE_IN_APP_SCHEDULER=False
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - backend_artifacts:/app/ml_artifacts
+
+  scheduler:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: sih26106_scheduler
+    restart: always
+    command: ["python", "-m", "app.services.monitoring.scheduler_worker"]
+    environment:
+      - DATABASE_URL=postgresql://postgres:secure_postgres_password@db:5432/email_threat_db
+      - ENVIRONMENT=production
+      - DEBUG=False
+      - MONITORING_DEFAULT_INTERVAL_MINUTES=15
+      - ENABLE_IN_APP_SCHEDULER=False
+    depends_on:
+      db:
+        condition: service_healthy
+      backend:
+        condition: service_started
+    volumes:
+      - backend_artifacts:/app/ml_artifacts
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: sih26106_frontend
+    restart: always
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000/api/v1
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
+  backend_artifacts:

@@ -1,0 +1,8 @@
+Benchmark,True_Label,Pred_Legitimate,Pred_Phishing,Pred_BEC
+Multiclass_Clean_Test,legitimate,72,3,0
+Multiclass_Clean_Test,phishing,3,72,0
+Multiclass_Clean_Test,bec,3,72,0
+
+Benchmark,True_Label,Pred_Benign_0,Pred_Phishing_1
+Binary_trec7_CrossSource,True_Benign_0,276,224
+Binary_trec7_CrossSource,True_Phish_1,34,466

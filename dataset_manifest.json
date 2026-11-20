@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-10-18T16:15:00.000000+00:00",
+  "storage_directory": "C:\\Users\\Varun S\\OneDrive\\Desktop\\smart\\backend\\data\\raw",
+  "governance_rule": "Stored in ignored backend/data/ directory. Never committed to source control.",
+  "raw_datasets": [
+    {
+      "id": "meajor_v2",
+      "name": "MeAJOR: Merged email Assets from Joint Open-source Repositories v2.0",
+      "record_id": "18471483",
+      "doi": "10.5281/zenodo.18471483",
+      "license": "Creative Commons Attribution 4.0 International (CC-BY-4.0)",
+      "filename": "meajor_cleaned_preprocessed.parquet.gzip",
+      "size_bytes": 86278230,
+      "sha256": "5a9de6c207634f068928ed0cc68d78ee2fd594ed9a587daf4048974c95715c1a",
+      "total_rows": 108685,
+      "sources_included": [
+        "trec5",
+        "trec6",
+        "trec7"
+      ],
+      "anonymization_note": "Replaces entities with [NAME], [URL], [PHONE], [ORGANIZATION]. Usable for text classification; unusable for URL/domain forensics."
+    },
+    {
+      "id": "zenodo_curated_enron",
+      "name": "Phishing Email Curated Datasets - Enron Corporate Subset",
+      "record_id": "8339691",
+      "doi": "10.5281/zenodo.8339691",
+      "license": "Creative Commons Attribution 4.0 International (CC-BY-4.0)",
+      "filename": "Enron.csv",
+      "size_bytes": 44837129,
+      "sha256": "c3b38cff06e23bba3043818e6c7ea84414f52636a0fb4be2880c2fdb8f8fe0ee",
+      "total_rows": 29767,
+      "provenance_note": "Label 0 represents authentic corporate email from Enron Corp. Label 1 contains merged external spam/phish and must not be used as Enron benign."
+    },
+    {
+      "id": "zenodo_curated_nigerian_fraud",
+      "name": "Phishing Email Curated Datasets - Nigerian Fraud (Advance-Fee 419 Corpus)",
+      "record_id": "8339691",
+      "doi": "10.5281/zenodo.8339691",
+      "license": "Creative Commons Attribution 4.0 International (CC-BY-4.0)",
+      "filename": "Nigerian_Fraud.csv",
+      "size_bytes": 9192393,
+      "sha256": "f5d6930763cae6feeae6484131c79655a7440abbb97d6f51eab757aea4e6ab4b",
+      "total_rows": 3332,
+      "provenance_note": "Contains historical Advance-Fee fraud, wire solicitation, and confidential business proposal emails. NOTE: Advance-fee scams are linguistically distinct from targeted corporate Business Email Compromise (e.g. CEO display fraud, vendor routing updates)."
+    }
+  ],
+  "frozen_evaluation_manifests": [
+    {
+      "id": "clean_test_multiclass",
+      "filename": "clean_test.json",
+      "path": "backend/data/processed/clean_test.json",
+      "sample_count": 225,
+      "class_distribution": {
+        "legitimate": 75,
+        "phishing": 75,
+        "bec": 75
+      },
+      "sha256": "e30128cf7e96bbf0839e44ffc203b573a9ebcf2925a176846feae7c21666497f",
+      "purpose": "Held-out test set for Multiclass Threat Classification and Hierarchical Threat Evaluation."
+    },
+    {
+      "id": "frozen_cross_source_binary",
+      "filename": "frozen_cross_source_test.json",
+      "path": "backend/data/processed/frozen_cross_source_test.json",
+      "sample_count": 600,
+      "class_distribution": {
+        "legitimate": 300,
+        "phishing": 300
+      },
+      "sha256": "63e17cf6cbcf74c2fa12ec5ceab2187d9a1e09559c55b6eb2d68997a3cf94bb3",
+      "purpose": "Common eligible test set for identical side-by-side comparison between TF-IDF baseline and deployed DistilBERT on cross-source MeAJOR trec7."
+    }
+  ]
+}

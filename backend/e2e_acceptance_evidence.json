@@ -1,0 +1,59 @@
+{
+  "scenario_1_benign_image": {
+    "message_id": "e2e_prov_001",
+    "threat_score": 0.041,
+    "threat_level": "safe",
+    "status": "PASSED"
+  },
+  "scenario_2_benign_qr": {
+    "message_id": "e2e_prov_002",
+    "threat_score": 0.05,
+    "threat_level": "safe",
+    "status": "PASSED"
+  },
+  "scenario_3_quishing": {
+    "message_id": "e2e_prov_003",
+    "threat_score": 0.85,
+    "threat_level": "high",
+    "case_id": 6,
+    "case_severity": "high",
+    "status": "PASSED"
+  },
+  "scenario_4_steganography": {
+    "message_id": "e2e_prov_004",
+    "threat_score": 0.85,
+    "threat_level": "high",
+    "ioc_type": "domain",
+    "ioc_severity": "medium",
+    "status": "PASSED"
+  },
+  "scenario_5_deduplication": {
+    "email_count": 4,
+    "case_count": 7,
+    "ioc_count": 22,
+    "status": "PASSED"
+  },
+  "scenario_6_scheduler_recovery": {
+    "cursor": "eml_sync_marker_v1",
+    "sync_status": "idle",
+    "status": "PASSED"
+  },
+  "scenario_7_quarantine": {
+    "email_id": 11,
+    "is_quarantined": true,
+    "audit_actor": "analyst",
+    "audit_action": "quarantine_email",
+    "status": "PASSED"
+  },
+  "scenario_8_dashboard": {
+    "total_scanned": 16,
+    "distribution": {
+      "critical": 0,
+      "high": 8,
+      "medium": 2,
+      "low": 1,
+      "safe": 5
+    },
+    "status": "PASSED"
+  }
+}

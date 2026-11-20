@@ -1,0 +1,195 @@
+{
+  "_metadata": {
+    "title": "Phase 10 Final Core Model Validation Metrics",
+    "model_version": "DistilBERT-v3.0-clean-corpus",
+    "checkpoint_sha256": "5ac69c03a36da1ffd00d39ec73da0829fc1d9ead72c86a3f99857e7324c8910c",
+    "generated_at": "2026-10-18T17:05:00Z",
+    "validation_status": "READY_TO_FREEZE"
+  },
+  "group_aware_multiclass_test": {
+    "dataset_name": "Group-Aware Held-Out Multiclass Test Set",
+    "sample_count": 225,
+    "class_distribution": {
+      "legitimate": 75,
+      "phishing": 75,
+      "bec": 75
+    },
+    "accuracy": 0.9733,
+    "accuracy_95ci": [
+      0.9431,
+      0.9877
+    ],
+    "macro_f1": 0.9733,
+    "weighted_f1": 0.9733,
+    "macro_precision": 0.9745,
+    "macro_recall": 0.9733,
+    "legitimate_fpr": 0.0133,
+    "legitimate_fpr_fraction": "1/75",
+    "legitimate_fpr_95ci": [
+      0.0024,
+      0.0717
+    ],
+    "phishing_recall": 0.9333,
+    "phishing_recall_95ci": [
+      0.8532,
+      0.9712
+    ],
+    "bec_recall": 1.0,
+    "bec_recall_95ci": [
+      0.9513,
+      1.0
+    ],
+    "per_class": {
+      "legitimate": {
+        "precision": 0.9367,
+        "recall": 0.9867,
+        "f1": 0.961,
+        "support": 75,
+        "pr_auc": 0.9969
+      },
+      "phishing": {
+        "precision": 1.0,
+        "recall": 0.9333,
+        "f1": 0.9655,
+        "support": 75,
+        "pr_auc": 0.9974
+      },
+      "bec": {
+        "precision": 0.9868,
+        "recall": 1.0,
+        "f1": 0.9934,
+        "support": 75,
+        "pr_auc": 0.9998
+      }
+    },
+    "confusion_matrix": [
+      [
+        74,
+        0,
+        1
+      ],
+      [
+        5,
+        70,
+        0
+      ],
+      [
+        0,
+        0,
+        75
+      ]
+    ],
+    "classes": [
+      "legitimate",
+      "phishing",
+      "bec"
+    ]
+  },
+  "untouched_corporate_enron": {
+    "dataset_name": "Untouched Corporate Benign (Enron Subset)",
+    "sample_count": 250,
+    "class_distribution": {
+      "legitimate": 250
+    },
+    "true_negatives": 249,
+    "false_positives": 1,
+    "false_positive_rate": 0.004,
+    "fpr_fraction": "1/250",
+    "fpr_95ci": [
+      0.0007,
+      0.0223
+    ]
+  },
+  "untouched_trec6_benign": {
+    "dataset_name": "Untouched Out-of-Domain Benign (TREC-6)",
+    "sample_count": 250,
+    "class_distribution": {
+      "legitimate": 250
+    },
+    "true_negatives": 211,
+    "false_positives": 39,
+    "false_positive_rate": 0.156,
+    "fpr_fraction": "39/250",
+    "fpr_95ci": [
+      0.1163,
+      0.2061
+    ]
+  },
+  "untouched_trec6_phishing": {
+    "dataset_name": "Untouched Out-of-Domain Phishing (TREC-6)",
+    "sample_count": 250,
+    "class_distribution": {
+      "phishing": 250
+    },
+    "phishing_true_positives": 229,
+    "phishing_recall": 0.916,
+    "phishing_recall_95ci": [
+      0.875,
+      0.9444
+    ],
+    "total_threat_recall": 0.92,
+    "total_threat_recall_95ci": [
+      0.8797,
+      0.9476
+    ]
+  },
+  "live_commercial_notifications": {
+    "dataset_name": "Live Commercial Notification Streams (Real Mailbox Sync)",
+    "sample_count": 7,
+    "class_distribution": {
+      "legitimate": 7
+    },
+    "true_negatives": 7,
+    "false_positives": 0,
+    "false_positive_rate": 0.0,
+    "fpr_fraction": "0/7",
+    "fpr_95ci": [
+      0.0,
+      0.3543
+    ]
+  },
+  "independent_corporate_bec_benchmark": {
+    "sample_count": 10,
+    "campaigns": [
+      "urgent_executive_wire_redirection",
+      "payroll_direct_deposit_modification",
+      "vendor_invoice_remittance_alteration",
+      "executive_directive_gift_card_exfiltration",
+      "confidential_acquisition_settlement"
+    ],
+    "correctly_detected_as_bec": 10,
+    "recall": 1.0,
+    "recall_95ci": [
+      0.7225,
+      1.0
+    ]
+  },
+  "independent_benign_finance_controls": {
+    "sample_count": 6,
+    "campaigns": [
+      "corporate_amex_billing_statements",
+      "approved_purchase_orders_net30",
+      "workday_payroll_slips",
+      "vendor_nda_countersignature",
+      "aws_monthly_tax_invoices",
+      "employee_festive_gift_vouchers"
+    ],
+    "correctly_detected_as_legitimate": 6,
+    "false_positive_rate": 0.0,
+    "fpr_fraction": "0/6",
+    "fpr_95ci": [
+      0.0,
+      0.3903
+    ]
+  },
+  "cpu_inference_latency": {
+    "sample_count": 100,
+    "warmup_runs": 10,
+    "mean_ms": 156.87,
+    "median_ms": 152.6,
+    "p95_ms": 214.75,
+    "p99_ms": 269.35,
+    "min_ms": 112.03,
+    "max_ms": 321.62
+  }
+}

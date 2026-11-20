@@ -1,0 +1,284 @@
+{
+  "evaluation_timestamp": "2026-10-18T20:28:23Z",
+  "evaluation_framework_version": "v2.0-integrity-verified",
+  "model_checkpoint": {
+    "path": "C:\\Users\\Varun S\\OneDrive\\Desktop\\smart\\backend\\app\\ml_artifacts\\model.safetensors",
+    "sha256": "5ac69c03a36da1ffd00d39ec73da0829fc1d9ead72c86a3f99857e7324c8910c",
+    "architecture": "DistilBertForSequenceClassification",
+    "id2label": {
+      "0": "legitimate",
+      "1": "phishing",
+      "2": "bec"
+    }
+  },
+  "discrepancy_resolution_audit": {
+    "root_cause_explanation": "Prior documentation compared models with mismatched test sets: TF-IDF used 600 samples (FPR denominator 300) while DistilBERT was reported on 1,000 samples (FPR denominator 500). In this framework, both models are evaluated on the exact same 600-sample frozen slice, and separate multiclass, binary, and hierarchical architectures are tested on the exact same 225-sample held-out split.",
+    "denominators_reconciliation": {
+      "multiclass_held_out_samples": 225,
+      "clean_legitimate_denominator": 75,
+      "clean_phishing_denominator": 75,
+      "clean_bec_denominator": 75,
+      "binary_threat_detection_malicious_denominator": 150,
+      "binary_threat_detection_benign_denominator": 75,
+      "cross_source_identical_test_samples": 600,
+      "cross_source_benign_denominator": 300,
+      "cross_source_phishing_denominator": 300
+    }
+  },
+  "benchmark_1_clean_test_multiclass_and_threat": {
+    "sample_count": 225,
+    "approach_a_current_multiclass_distilbert": {
+      "accuracy": 0.9467,
+      "macro_precision": 0.947,
+      "macro_recall": 0.9467,
+      "macro_f1": 0.9465,
+      "weighted_f1": 0.9465,
+      "false_positive_rate_on_legitimate": {
+        "rate": 0.0667,
+        "false_positives": 5,
+        "denominator_total_legitimate": 75
+      },
+      "per_class": {
+        "legitimate": {
+          "support": 75,
+          "precision": 0.9091,
+          "recall": 0.9333,
+          "f1_score": 0.9211
+        },
+        "phishing": {
+          "support": 75,
+          "precision": 0.9577,
+          "recall": 0.9067,
+          "f1_score": 0.9315
+        },
+        "bec": {
+          "support": 75,
+          "precision": 0.974,
+          "recall": 1.0,
+          "f1_score": 0.9868
+        }
+      },
+      "confusion_matrix": {
+        "classes": [
+          "legitimate",
+          "phishing",
+          "bec"
+        ],
+        "matrix": [
+          [
+            70,
+            3,
+            2
+          ],
+          [
+            7,
+            68,
+            0
+          ],
+          [
+            0,
+            0,
+            75
+          ]
+        ]
+      },
+      "latency_ms": {
+        "mean": 227.85,
+        "median": 222.22,
+        "p95": 312.36
+      }
+    },
+    "approach_b_binary_threat_detection": {
+      "accuracy": 0.9511,
+      "precision": 0.9603,
+      "recall": 0.9667,
+      "f1_score": 0.9635,
+      "false_positive_rate_on_legitimate": {
+        "rate": 0.08,
+        "false_positives": 6,
+        "denominator_total_legitimate": 75
+      },
+      "confusion_matrix": {
+        "tn": 69,
+        "fp": 6,
+        "fn": 5,
+        "tp": 145
+      },
+      "latency_ms": {
+        "mean": 227.85,
+        "median": 222.22,
+        "p95": 312.36
+      }
+    },
+    "approach_c_hierarchical_threat_classifier": {
+      "accuracy": 0.8044,
+      "macro_precision": 0.8463,
+      "macro_recall": 0.8044,
+      "macro_f1": 0.8018,
+      "weighted_f1": 0.8018,
+      "false_positive_rate_on_legitimate": {
+        "rate": 0.08,
+        "false_positives": 6,
+        "denominator_total_legitimate": 75
+      },
+      "per_class": {
+        "legitimate": {
+          "support": 75,
+          "precision": 0.9324,
+          "recall": 0.92,
+          "f1_score": 0.9262
+        },
+        "phishing": {
+          "support": 75,
+          "precision": 0.6509,
+          "recall": 0.92,
+          "f1_score": 0.7624
+        },
+        "bec": {
+          "support": 75,
+          "precision": 0.9556,
+          "recall": 0.5733,
+          "f1_score": 0.7167
+        }
+      },
+      "confusion_matrix": {
+        "classes": [
+          "legitimate",
+          "phishing",
+          "bec"
+        ],
+        "matrix": [
+          [
+            69,
+            5,
+            1
+          ],
+          [
+            5,
+            69,
+            1
+          ],
+          [
+            0,
+            32,
+            43
+          ]
+        ]
+      },
+      "latency_ms": {
+        "mean": 227.85,
+        "median": 222.22,
+        "p95": 312.36
+      }
+    },
+    "approach_d_tfidf_logistic_regression": {
+      "accuracy": 0.9111,
+      "macro_precision": 0.9145,
+      "macro_recall": 0.9111,
+      "macro_f1": 0.9091,
+      "weighted_f1": 0.9091,
+      "false_positive_rate_on_legitimate": {
+        "rate": 0.0533,
+        "false_positives": 4,
+        "denominator_total_legitimate": 75
+      },
+      "per_class": {
+        "legitimate": {
+          "support": 75,
+          "precision": 0.8659,
+          "recall": 0.9467,
+          "f1_score": 0.9045
+        },
+        "phishing": {
+          "support": 75,
+          "precision": 0.9516,
+          "recall": 0.7867,
+          "f1_score": 0.8613
+        },
+        "bec": {
+          "support": 75,
+          "precision": 0.9259,
+          "recall": 1.0,
+          "f1_score": 0.9615
+        }
+      },
+      "confusion_matrix": {
+        "classes": [
+          "legitimate",
+          "phishing",
+          "bec"
+        ],
+        "matrix": [
+          [
+            71,
+            3,
+            1
+          ],
+          [
+            11,
+            59,
+            5
+          ],
+          [
+            0,
+            0,
+            75
+          ]
+        ]
+      },
+      "latency_ms": {
+        "mean": 0.01,
+        "median": 0.01,
+        "p95": 0.01
+      }
+    }
+  },
+  "benchmark_2_frozen_cross_source_binary": {
+    "sample_count": 600,
+    "identical_test_set_hash": "ccc4ecf0431de5ffc90fee8b2317ea16af9394d40f4914da91b320e6c24f4903",
+    "tfidf_logistic_regression": {
+      "accuracy": 0.71,
+      "precision": 0.6667,
+      "recall": 0.84,
+      "f1_score": 0.7434,
+      "false_positive_rate_on_legitimate": {
+        "rate": 0.42,
+        "false_positives": 126,
+        "denominator_total_legitimate": 300
+      },
+      "confusion_matrix": {
+        "tn": 174,
+        "fp": 126,
+        "fn": 48,
+        "tp": 252
+      },
+      "latency_ms": {
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0
+      }
+    },
+    "deployed_distilbert": {
+      "accuracy": 0.7783,
+      "precision": 0.7352,
+      "recall": 0.87,
+      "f1_score": 0.7969,
+      "false_positive_rate_on_legitimate": {
+        "rate": 0.3133,
+        "false_positives": 94,
+        "denominator_total_legitimate": 300
+      },
+      "confusion_matrix": {
+        "tn": 206,
+        "fp": 94,
+        "fn": 39,
+        "tp": 261
+      },
+      "latency_ms": {
+        "mean": 183.21,
+        "median": 174.55,
+        "p95": 244.02
+      }
+    }
+  }
+}

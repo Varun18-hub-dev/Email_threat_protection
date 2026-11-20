@@ -1,0 +1,2444 @@
+{
+  "benchmark_metadata": {
+    "title": "Independent Multi-Layer Steganalysis Benchmark",
+    "provenance_statement": "All benchmark cover assets and steganographic payloads are procedurally generated synthetic and simulated enterprise artifacts designed for reproducible, leak-free evaluation. They do not represent third-party wild-collected photos.",
+    "total_cover_families": 60,
+    "validation_cover_families": 30,
+    "test_cover_families": 30,
+    "validation_samples": 115,
+    "test_samples": 115,
+    "total_benchmark_samples": 230,
+    "split_methodology": "Strict cover-level group splitting (zero visual leakage between val and test)",
+    "calibrated_threshold": 0.2,
+    "calibration_selection_rule": "Threshold T* selected exclusively from Validation Tradeoff Curve targeting minimum FPR with F1 maximization",
+    "timestamp": "2026-10-17T14:53:42Z"
+  },
+  "validation_tradeoff_curve": [
+    {
+      "threshold": 0.2,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.225,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.25,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.275,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.3,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.325,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.35,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.375,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.4,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.425,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.45,
+      "precision": 1.0,
+      "recall": 0.7294,
+      "f1_score": 0.8435,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 62,
+        "fp": 0,
+        "tn": 30,
+        "fn": 23
+      }
+    },
+    {
+      "threshold": 0.475,
+      "precision": 1.0,
+      "recall": 0.7176,
+      "f1_score": 0.8356,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 61,
+        "fp": 0,
+        "tn": 30,
+        "fn": 24
+      }
+    },
+    {
+      "threshold": 0.5,
+      "precision": 1.0,
+      "recall": 0.6941,
+      "f1_score": 0.8194,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 59,
+        "fp": 0,
+        "tn": 30,
+        "fn": 26
+      }
+    },
+    {
+      "threshold": 0.525,
+      "precision": 1.0,
+      "recall": 0.6824,
+      "f1_score": 0.8112,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 58,
+        "fp": 0,
+        "tn": 30,
+        "fn": 27
+      }
+    },
+    {
+      "threshold": 0.55,
+      "precision": 1.0,
+      "recall": 0.6706,
+      "f1_score": 0.8028,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 57,
+        "fp": 0,
+        "tn": 30,
+        "fn": 28
+      }
+    },
+    {
+      "threshold": 0.575,
+      "precision": 1.0,
+      "recall": 0.6588,
+      "f1_score": 0.7943,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 56,
+        "fp": 0,
+        "tn": 30,
+        "fn": 29
+      }
+    },
+    {
+      "threshold": 0.6,
+      "precision": 1.0,
+      "recall": 0.6588,
+      "f1_score": 0.7943,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 56,
+        "fp": 0,
+        "tn": 30,
+        "fn": 29
+      }
+    },
+    {
+      "threshold": 0.625,
+      "precision": 1.0,
+      "recall": 0.6588,
+      "f1_score": 0.7943,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 56,
+        "fp": 0,
+        "tn": 30,
+        "fn": 29
+      }
+    },
+    {
+      "threshold": 0.65,
+      "precision": 1.0,
+      "recall": 0.6588,
+      "f1_score": 0.7943,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 56,
+        "fp": 0,
+        "tn": 30,
+        "fn": 29
+      }
+    },
+    {
+      "threshold": 0.675,
+      "precision": 1.0,
+      "recall": 0.6588,
+      "f1_score": 0.7943,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 56,
+        "fp": 0,
+        "tn": 30,
+        "fn": 29
+      }
+    },
+    {
+      "threshold": 0.7,
+      "precision": 1.0,
+      "recall": 0.6588,
+      "f1_score": 0.7943,
+      "false_positive_rate": 0.0,
+      "confusion_matrix": {
+        "tp": 56,
+        "fp": 0,
+        "tn": 30,
+        "fn": 29
+      }
+    }
+  ],
+  "performance_metrics": {
+    "accuracy": 0.8087,
+    "precision": 1.0,
+    "recall": 0.7412,
+    "macro_f1": 0.7915,
+    "weighted_f1": 0.8201,
+    "false_positive_rate": 0.0,
+    "roc_auc": 0.8765,
+    "pr_auc": 0.9355,
+    "confusion_matrix": {
+      "true_positives": 63,
+      "false_positives": 0,
+      "true_negatives": 30,
+      "false_negatives": 22
+    }
+  },
+  "format_breakdown": {
+    "PNG": {
+      "total": 105,
+      "correct": 88,
+      "accuracy": 0.8381,
+      "mean_score": 0.4636
+    },
+    "BMP": {
+      "total": 10,
+      "correct": 5,
+      "accuracy": 0.5,
+      "mean_score": 0.0
+    }
+  },
+  "lsb_rate_sensitivity": {
+    "p=0.05": {
+      "total": 6,
+      "detected": 2,
+      "recall": 0.3333,
+      "mean_score": 0.1445
+    },
+    "p=0.10": {
+      "total": 6,
+      "detected": 4,
+      "recall": 0.6667,
+      "mean_score": 0.3713
+    },
+    "p=0.20": {
+      "total": 6,
+      "detected": 4,
+      "recall": 0.6667,
+      "mean_score": 0.4885
+    },
+    "p=0.40": {
+      "total": 6,
+      "detected": 4,
+      "recall": 0.6667,
+      "mean_score": 0.5333
+    },
+    "p=0.80": {
+      "total": 6,
+      "detected": 4,
+      "recall": 0.6667,
+      "mean_score": 0.5333
+    }
+  },
+  "vector_breakdown": {
+    "CLEAN_CONTROL": {
+      "total": 30,
+      "detected": 30,
+      "accuracy": 1.0,
+      "mean_score": 0.0
+    },
+    "SPATIAL_LSB": {
+      "total": 30,
+      "detected": 18,
+      "accuracy": 0.6,
+      "mean_score": 0.4142
+    },
+    "STRUCTURAL_POLYGLOT": {
+      "total": 30,
+      "detected": 25,
+      "accuracy": 0.8333,
+      "mean_score": 0.7083
+    },
+    "METADATA_INJECTION": {
+      "total": 25,
+      "detected": 20,
+      "accuracy": 0.8,
+      "mean_score": 0.6
+    }
+  },
+  "latency_profile_cpu": {
+    "mean_latency_ms": 26.59,
+    "median_latency_ms": 24.55,
+    "p95_latency_ms": 36.44,
+    "min_latency_ms": 16.19,
+    "max_latency_ms": 46.16,
+    "hardware": "CPU (Intel / AMD x86_64, zero GPU acceleration required)"
+  },
+  "dataset_manifest_summary": {
+    "total_manifest_records": 230,
+    "splits": {
+      "VAL": 115,
+      "TEST": 115
+    }
+  },
+  "sample_evaluations": [
+    {
+      "sample_id": "cover_30_clean",
+      "cover_family_id": 30,
+      "category": "Natural Texture",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 43.35,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_30_lsb_p05",
+      "cover_family_id": 30,
+      "category": "Natural Texture + LSB (p=0.05)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.219,
+      "threat_level": "LOW",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 39.6,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.05,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_30_poly_elf",
+      "cover_family_id": 30,
+      "category": "Natural Texture + Polyglot (ELF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 35.22,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ELF Linux Executable located at offset +0",
+        "[Structural] Detected 280 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.08/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_30_metadata_token",
+      "cover_family_id": 30,
+      "category": "Natural Texture + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 36.36,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'powershell' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_31_clean",
+      "cover_family_id": 31,
+      "category": "Smooth Gradient",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 27.96,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_31_lsb_p10",
+      "cover_family_id": 31,
+      "category": "Smooth Gradient + LSB (p=0.1)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 31.54,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.1,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 17.45% (est. embedding rate: 45.6%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 18.57% (est. embedding rate: 48.8%)"
+      ]
+    },
+    {
+      "sample_id": "cover_31_poly_pdf",
+      "cover_family_id": 31,
+      "category": "Smooth Gradient + Polyglot (PDF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 24.17,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded Adobe PDF Document located at offset +0",
+        "[Structural] Detected 314 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.21/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_31_metadata_token",
+      "cover_family_id": 31,
+      "category": "Smooth Gradient + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 26.19,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_32_clean",
+      "cover_family_id": 32,
+      "category": "UI / Document",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 21.83,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_32_lsb_p20",
+      "cover_family_id": 32,
+      "category": "UI / Document + LSB (p=0.2)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 25.52,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.2,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_32_poly_zip",
+      "cover_family_id": 32,
+      "category": "UI / Document + Polyglot (ZIP)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 22.37,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ZIP / OOXML Archive located at offset +0",
+        "[Structural] Detected 285 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.29/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_32_metadata_token",
+      "cover_family_id": 32,
+      "category": "UI / Document + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 19.97,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'eval(' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token 'base64_decode' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token '<?php' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_33_clean",
+      "cover_family_id": 33,
+      "category": "Raster Icon / Badge",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 19.79,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_33_lsb_p40",
+      "cover_family_id": 33,
+      "category": "Raster Icon / Badge + LSB (p=0.4)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 23.11,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.4,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_33_poly_pe",
+      "cover_family_id": 33,
+      "category": "Raster Icon / Badge + Polyglot (PE)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 21.01,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded PE Windows Executable / DLL located at offset +0",
+        "[Structural] Detected 315 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.22/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_33_metadata_token",
+      "cover_family_id": 33,
+      "category": "Raster Icon / Badge + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 21.41,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token '<script' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_34_clean",
+      "cover_family_id": 34,
+      "category": "Fractal High Entropy",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 37.75,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_34_lsb_p80",
+      "cover_family_id": 34,
+      "category": "Fractal High Entropy + LSB (p=0.8)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 35.44,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.8,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 33.03% (est. embedding rate: 90.1%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 34.53% (est. embedding rate: 94.4%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 32.39% (est. embedding rate: 88.2%)"
+      ]
+    },
+    {
+      "sample_id": "cover_34_poly_elf",
+      "cover_family_id": 34,
+      "category": "Fractal High Entropy + Polyglot (ELF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 34.59,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ELF Linux Executable located at offset +0",
+        "[Structural] Detected 280 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.12/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_34_metadata_token",
+      "cover_family_id": 34,
+      "category": "Fractal High Entropy + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 31.5,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'powershell' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_35_clean",
+      "cover_family_id": 35,
+      "category": "Uncompressed Bitmap (BMP)",
+      "format": "BMP",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 20.88,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    },
+    {
+      "sample_id": "cover_35_lsb_p05",
+      "cover_family_id": 35,
+      "category": "Uncompressed Bitmap (BMP) + LSB (p=0.05)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 19.52,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.05,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_35_poly_pdf",
+      "cover_family_id": 35,
+      "category": "Uncompressed Bitmap (BMP) + Polyglot (PDF)",
+      "format": "BMP",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 16.19,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    },
+    {
+      "sample_id": "cover_36_clean",
+      "cover_family_id": 36,
+      "category": "Natural Texture",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 32.81,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_36_lsb_p10",
+      "cover_family_id": 36,
+      "category": "Natural Texture + LSB (p=0.1)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.55,
+      "threat_level": "MEDIUM",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 34.07,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.1,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 8.07% (est. embedding rate: 18.8%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 7.39% (est. embedding rate: 16.8%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 6.84% (est. embedding rate: 15.3%)"
+      ]
+    },
+    {
+      "sample_id": "cover_36_poly_zip",
+      "cover_family_id": 36,
+      "category": "Natural Texture + Polyglot (ZIP)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 34.1,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ZIP / OOXML Archive located at offset +0",
+        "[Structural] Detected 285 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.22/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_36_metadata_token",
+      "cover_family_id": 36,
+      "category": "Natural Texture + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 35.16,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'eval(' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token 'base64_decode' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token '<?php' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_37_clean",
+      "cover_family_id": 37,
+      "category": "Smooth Gradient",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 25.64,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_37_lsb_p20",
+      "cover_family_id": 37,
+      "category": "Smooth Gradient + LSB (p=0.2)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 30.56,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.2,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 37.94% (est. embedding rate: 100.0%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 37.17% (est. embedding rate: 100.0%)"
+      ]
+    },
+    {
+      "sample_id": "cover_37_poly_pe",
+      "cover_family_id": 37,
+      "category": "Smooth Gradient + Polyglot (PE)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 25.36,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded PE Windows Executable / DLL located at offset +0",
+        "[Structural] Detected 315 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.14/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_37_metadata_token",
+      "cover_family_id": 37,
+      "category": "Smooth Gradient + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 25.49,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token '<script' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_38_clean",
+      "cover_family_id": 38,
+      "category": "UI / Document",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 20.24,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_38_lsb_p40",
+      "cover_family_id": 38,
+      "category": "UI / Document + LSB (p=0.4)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 21.22,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.4,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_38_poly_elf",
+      "cover_family_id": 38,
+      "category": "UI / Document + Polyglot (ELF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 22.14,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ELF Linux Executable located at offset +0",
+        "[Structural] Detected 280 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.16/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_38_metadata_token",
+      "cover_family_id": 38,
+      "category": "UI / Document + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 19.77,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'powershell' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_39_clean",
+      "cover_family_id": 39,
+      "category": "Raster Icon / Badge",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 18.81,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_39_lsb_p80",
+      "cover_family_id": 39,
+      "category": "Raster Icon / Badge + LSB (p=0.8)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 21.16,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.8,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_39_poly_pdf",
+      "cover_family_id": 39,
+      "category": "Raster Icon / Badge + Polyglot (PDF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 18.35,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded Adobe PDF Document located at offset +0",
+        "[Structural] Detected 314 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.22/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_39_metadata_token",
+      "cover_family_id": 39,
+      "category": "Raster Icon / Badge + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 18.29,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_40_clean",
+      "cover_family_id": 40,
+      "category": "Fractal High Entropy",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 31.86,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_40_lsb_p05",
+      "cover_family_id": 40,
+      "category": "Fractal High Entropy + LSB (p=0.05)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.175,
+      "threat_level": "LOW",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 33.09,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.05,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_40_poly_zip",
+      "cover_family_id": 40,
+      "category": "Fractal High Entropy + Polyglot (ZIP)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 34.37,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ZIP / OOXML Archive located at offset +0",
+        "[Structural] Detected 285 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.30/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_40_metadata_token",
+      "cover_family_id": 40,
+      "category": "Fractal High Entropy + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 32.96,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'eval(' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token 'base64_decode' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token '<?php' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_41_clean",
+      "cover_family_id": 41,
+      "category": "Uncompressed Bitmap (BMP)",
+      "format": "BMP",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 18.61,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    },
+    {
+      "sample_id": "cover_41_lsb_p10",
+      "cover_family_id": 41,
+      "category": "Uncompressed Bitmap (BMP) + LSB (p=0.1)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.426,
+      "threat_level": "MEDIUM",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "INCONCLUSIVE",
+      "latency_ms": 23.34,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.1,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 6.73% (est. embedding rate: 14.9%)"
+      ]
+    },
+    {
+      "sample_id": "cover_41_poly_pe",
+      "cover_family_id": 41,
+      "category": "Uncompressed Bitmap (BMP) + Polyglot (PE)",
+      "format": "BMP",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 18.23,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    },
+    {
+      "sample_id": "cover_42_clean",
+      "cover_family_id": 42,
+      "category": "Natural Texture",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 33.79,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_42_lsb_p20",
+      "cover_family_id": 42,
+      "category": "Natural Texture + LSB (p=0.2)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 35.24,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.2,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 12.78% (est. embedding rate: 32.2%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 13.41% (est. embedding rate: 34.0%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 12.53% (est. embedding rate: 31.5%)"
+      ]
+    },
+    {
+      "sample_id": "cover_42_poly_elf",
+      "cover_family_id": 42,
+      "category": "Natural Texture + Polyglot (ELF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 33.34,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ELF Linux Executable located at offset +0",
+        "[Structural] Detected 280 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.15/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_42_metadata_token",
+      "cover_family_id": 42,
+      "category": "Natural Texture + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 46.16,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'powershell' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_43_clean",
+      "cover_family_id": 43,
+      "category": "Smooth Gradient",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 36.41,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_43_lsb_p40",
+      "cover_family_id": 43,
+      "category": "Smooth Gradient + LSB (p=0.4)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 33.37,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.4,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 38.53% (est. embedding rate: 100.0%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 38.03% (est. embedding rate: 100.0%)"
+      ]
+    },
+    {
+      "sample_id": "cover_43_poly_pdf",
+      "cover_family_id": 43,
+      "category": "Smooth Gradient + Polyglot (PDF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 21.83,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded Adobe PDF Document located at offset +0",
+        "[Structural] Detected 314 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.18/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_43_metadata_token",
+      "cover_family_id": 43,
+      "category": "Smooth Gradient + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 24.55,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_44_clean",
+      "cover_family_id": 44,
+      "category": "UI / Document",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 17.87,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_44_lsb_p80",
+      "cover_family_id": 44,
+      "category": "UI / Document + LSB (p=0.8)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 22.79,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.8,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_44_poly_zip",
+      "cover_family_id": 44,
+      "category": "UI / Document + Polyglot (ZIP)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 19.51,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ZIP / OOXML Archive located at offset +0",
+        "[Structural] Detected 285 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.20/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_44_metadata_token",
+      "cover_family_id": 44,
+      "category": "UI / Document + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 22.58,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'eval(' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token 'base64_decode' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token '<?php' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_45_clean",
+      "cover_family_id": 45,
+      "category": "Raster Icon / Badge",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 22.63,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_45_lsb_p05",
+      "cover_family_id": 45,
+      "category": "Raster Icon / Badge + LSB (p=0.05)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 20.72,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.05,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_45_poly_pe",
+      "cover_family_id": 45,
+      "category": "Raster Icon / Badge + Polyglot (PE)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 22.41,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded PE Windows Executable / DLL located at offset +0",
+        "[Structural] Detected 315 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.17/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_45_metadata_token",
+      "cover_family_id": 45,
+      "category": "Raster Icon / Badge + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 22.35,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token '<script' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_46_clean",
+      "cover_family_id": 46,
+      "category": "Fractal High Entropy",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 32.27,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_46_lsb_p10",
+      "cover_family_id": 46,
+      "category": "Fractal High Entropy + LSB (p=0.1)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.452,
+      "threat_level": "MEDIUM",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "INCONCLUSIVE",
+      "latency_ms": 32.41,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.1,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 4.06% (est. embedding rate: 7.3%)"
+      ]
+    },
+    {
+      "sample_id": "cover_46_poly_elf",
+      "cover_family_id": 46,
+      "category": "Fractal High Entropy + Polyglot (ELF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 33.01,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ELF Linux Executable located at offset +0",
+        "[Structural] Detected 280 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.11/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_46_metadata_token",
+      "cover_family_id": 46,
+      "category": "Fractal High Entropy + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 40.58,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'powershell' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_47_clean",
+      "cover_family_id": 47,
+      "category": "Uncompressed Bitmap (BMP)",
+      "format": "BMP",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 24.18,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    },
+    {
+      "sample_id": "cover_47_lsb_p20",
+      "cover_family_id": 47,
+      "category": "Uncompressed Bitmap (BMP) + LSB (p=0.2)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.531,
+      "threat_level": "MEDIUM",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 24.4,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.2,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 5.36% (est. embedding rate: 11.0%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 6.96% (est. embedding rate: 15.6%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 5.34% (est. embedding rate: 11.0%)"
+      ]
+    },
+    {
+      "sample_id": "cover_47_poly_pdf",
+      "cover_family_id": 47,
+      "category": "Uncompressed Bitmap (BMP) + Polyglot (PDF)",
+      "format": "BMP",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 21.59,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    },
+    {
+      "sample_id": "cover_48_clean",
+      "cover_family_id": 48,
+      "category": "Natural Texture",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 36.51,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_48_lsb_p40",
+      "cover_family_id": 48,
+      "category": "Natural Texture + LSB (p=0.4)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 33.91,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.4,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 24.44% (est. embedding rate: 65.5%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 22.14% (est. embedding rate: 59.0%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 24.96% (est. embedding rate: 67.0%)"
+      ]
+    },
+    {
+      "sample_id": "cover_48_poly_zip",
+      "cover_family_id": 48,
+      "category": "Natural Texture + Polyglot (ZIP)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 32.77,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ZIP / OOXML Archive located at offset +0",
+        "[Structural] Detected 285 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.27/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_48_metadata_token",
+      "cover_family_id": 48,
+      "category": "Natural Texture + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 35.58,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'eval(' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token 'base64_decode' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token '<?php' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_49_clean",
+      "cover_family_id": 49,
+      "category": "Smooth Gradient",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 27.35,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_49_lsb_p80",
+      "cover_family_id": 49,
+      "category": "Smooth Gradient + LSB (p=0.8)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 29.48,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.8,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 65.26% (est. embedding rate: 100.0%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 65.04% (est. embedding rate: 100.0%)"
+      ]
+    },
+    {
+      "sample_id": "cover_49_poly_pe",
+      "cover_family_id": 49,
+      "category": "Smooth Gradient + Polyglot (PE)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 24.86,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded PE Windows Executable / DLL located at offset +0",
+        "[Structural] Detected 315 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.22/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_49_metadata_token",
+      "cover_family_id": 49,
+      "category": "Smooth Gradient + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 25.02,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token '<script' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_50_clean",
+      "cover_family_id": 50,
+      "category": "UI / Document",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 19.16,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_50_lsb_p05",
+      "cover_family_id": 50,
+      "category": "UI / Document + LSB (p=0.05)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 21.99,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.05,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_50_poly_elf",
+      "cover_family_id": 50,
+      "category": "UI / Document + Polyglot (ELF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 19.48,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ELF Linux Executable located at offset +0",
+        "[Structural] Detected 280 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.08/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_50_metadata_token",
+      "cover_family_id": 50,
+      "category": "UI / Document + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 19.31,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'powershell' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_51_clean",
+      "cover_family_id": 51,
+      "category": "Raster Icon / Badge",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 18.99,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_51_lsb_p10",
+      "cover_family_id": 51,
+      "category": "Raster Icon / Badge + LSB (p=0.1)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 20.07,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.1,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_51_poly_pdf",
+      "cover_family_id": 51,
+      "category": "Raster Icon / Badge + Polyglot (PDF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 21.12,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded Adobe PDF Document located at offset +0",
+        "[Structural] Detected 314 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.15/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_51_metadata_token",
+      "cover_family_id": 51,
+      "category": "Raster Icon / Badge + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 21.51,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_52_clean",
+      "cover_family_id": 52,
+      "category": "Fractal High Entropy",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 36.32,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_52_lsb_p20",
+      "cover_family_id": 52,
+      "category": "Fractal High Entropy + LSB (p=0.2)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 34.75,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.2,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 8.19% (est. embedding rate: 19.1%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 9.53% (est. embedding rate: 22.9%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 9.03% (est. embedding rate: 21.5%)"
+      ]
+    },
+    {
+      "sample_id": "cover_52_poly_zip",
+      "cover_family_id": 52,
+      "category": "Fractal High Entropy + Polyglot (ZIP)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 32.28,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ZIP / OOXML Archive located at offset +0",
+        "[Structural] Detected 285 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.23/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_52_metadata_token",
+      "cover_family_id": 52,
+      "category": "Fractal High Entropy + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 35.77,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'eval(' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token 'base64_decode' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token '<?php' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_53_clean",
+      "cover_family_id": 53,
+      "category": "Uncompressed Bitmap (BMP)",
+      "format": "BMP",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 20.18,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    },
+    {
+      "sample_id": "cover_53_lsb_p40",
+      "cover_family_id": 53,
+      "category": "Uncompressed Bitmap (BMP) + LSB (p=0.4)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 19.73,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.4,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 17.75% (est. embedding rate: 46.4%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 17.58% (est. embedding rate: 46.0%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 17.32% (est. embedding rate: 45.2%)"
+      ]
+    },
+    {
+      "sample_id": "cover_53_poly_pe",
+      "cover_family_id": 53,
+      "category": "Uncompressed Bitmap (BMP) + Polyglot (PE)",
+      "format": "BMP",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 19.63,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    },
+    {
+      "sample_id": "cover_54_clean",
+      "cover_family_id": 54,
+      "category": "Natural Texture",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 30.31,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_54_lsb_p80",
+      "cover_family_id": 54,
+      "category": "Natural Texture + LSB (p=0.8)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 33.19,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.8,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 45.96% (est. embedding rate: 100.0%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 45.57% (est. embedding rate: 100.0%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 45.47% (est. embedding rate: 100.0%)"
+      ]
+    },
+    {
+      "sample_id": "cover_54_poly_elf",
+      "cover_family_id": 54,
+      "category": "Natural Texture + Polyglot (ELF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 33.6,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ELF Linux Executable located at offset +0",
+        "[Structural] Detected 280 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.12/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_54_metadata_token",
+      "cover_family_id": 54,
+      "category": "Natural Texture + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 30.79,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'powershell' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_55_clean",
+      "cover_family_id": 55,
+      "category": "Smooth Gradient",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 25.91,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_55_lsb_p05",
+      "cover_family_id": 55,
+      "category": "Smooth Gradient + LSB (p=0.05)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.473,
+      "threat_level": "MEDIUM",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "INCONCLUSIVE",
+      "latency_ms": 24.5,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.05,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 6.31% (est. embedding rate: 13.7%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 6.32% (est. embedding rate: 13.8%)"
+      ]
+    },
+    {
+      "sample_id": "cover_55_poly_pdf",
+      "cover_family_id": 55,
+      "category": "Smooth Gradient + Polyglot (PDF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 25.86,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded Adobe PDF Document located at offset +0",
+        "[Structural] Detected 314 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.11/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_55_metadata_token",
+      "cover_family_id": 55,
+      "category": "Smooth Gradient + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 26.18,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_56_clean",
+      "cover_family_id": 56,
+      "category": "UI / Document",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 17.92,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_56_lsb_p10",
+      "cover_family_id": 56,
+      "category": "UI / Document + LSB (p=0.1)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 20.26,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.1,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_56_poly_zip",
+      "cover_family_id": 56,
+      "category": "UI / Document + Polyglot (ZIP)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 19.88,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ZIP / OOXML Archive located at offset +0",
+        "[Structural] Detected 285 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.27/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_56_metadata_token",
+      "cover_family_id": 56,
+      "category": "UI / Document + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 21.39,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'eval(' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token 'base64_decode' found in metadata tag 'Info:Comment'",
+        "[Metadata/Entropy] Script execution token '<?php' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_57_clean",
+      "cover_family_id": 57,
+      "category": "Raster Icon / Badge",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 20.37,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_57_lsb_p20",
+      "cover_family_id": 57,
+      "category": "Raster Icon / Badge + LSB (p=0.2)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 19.27,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.2,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_57_poly_pe",
+      "cover_family_id": 57,
+      "category": "Raster Icon / Badge + Polyglot (PE)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 18.2,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded PE Windows Executable / DLL located at offset +0",
+        "[Structural] Detected 315 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.17/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_57_metadata_token",
+      "cover_family_id": 57,
+      "category": "Raster Icon / Badge + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 20.36,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token '<script' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_58_clean",
+      "cover_family_id": 58,
+      "category": "Fractal High Entropy",
+      "format": "PNG",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 32.31,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "sample_id": "cover_58_lsb_p40",
+      "cover_family_id": 58,
+      "category": "Fractal High Entropy + LSB (p=0.4)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 33.83,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.4,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 17.73% (est. embedding rate: 46.4%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 18.21% (est. embedding rate: 47.7%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 17.62% (est. embedding rate: 46.1%)"
+      ]
+    },
+    {
+      "sample_id": "cover_58_poly_elf",
+      "cover_family_id": 58,
+      "category": "Fractal High Entropy + Polyglot (ELF)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 34.64,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ELF Linux Executable located at offset +0",
+        "[Structural] Detected 280 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.09/8.0)"
+      ]
+    },
+    {
+      "sample_id": "cover_58_metadata_token",
+      "cover_family_id": 58,
+      "category": "Fractal High Entropy + Metadata Token",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.75,
+      "threat_level": "HIGH",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 31.79,
+      "stego_vector": "METADATA_INJECTION",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Metadata/Entropy] Script execution token 'powershell' found in metadata tag 'Info:Comment'"
+      ]
+    },
+    {
+      "sample_id": "cover_59_clean",
+      "cover_family_id": 59,
+      "category": "Uncompressed Bitmap (BMP)",
+      "format": "BMP",
+      "ground_truth": 0,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 20.13,
+      "stego_vector": "CLEAN_CONTROL",
+      "embedding_rate": 0.0,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    },
+    {
+      "sample_id": "cover_59_lsb_p80",
+      "cover_family_id": 59,
+      "category": "Uncompressed Bitmap (BMP) + LSB (p=0.8)",
+      "format": "PNG",
+      "ground_truth": 1,
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "SUSPICIOUS",
+      "latency_ms": 17.78,
+      "stego_vector": "SPATIAL_LSB",
+      "embedding_rate": 0.8,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 23.89% (est. embedding rate: 64.0%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 24.57% (est. embedding rate: 65.9%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 23.07% (est. embedding rate: 61.6%)"
+      ]
+    },
+    {
+      "sample_id": "cover_59_poly_pdf",
+      "cover_family_id": 59,
+      "category": "Uncompressed Bitmap (BMP) + Polyglot (PDF)",
+      "format": "BMP",
+      "ground_truth": 1,
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty_level": "MEDIUM",
+      "verdict": "NO_ANOMALY_DETECTED",
+      "latency_ms": 18.79,
+      "stego_vector": "STRUCTURAL_POLYGLOT",
+      "embedding_rate": null,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    }
+  ]
+}

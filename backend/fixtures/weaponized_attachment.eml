@@ -1,0 +1,32 @@
+From: "Accounts Payable Department" <billing@fast-invoicing-service.top>
+To: "Sarah Jenkins" <sarah.jenkins@enterprise-corp.com>
+Subject: Past Due Invoice INV-99102 - Immediate Settlement Required
+Date: Fri, 15 Oct 2026 18:05:00 +0000
+Message-ID: <msg-malware-004@fast-invoicing.top>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============BOUNDARY123456=="
+Authentication-Results: mx.enterprise-corp.com;
+        spf=fail;
+        dkim=none;
+        dmarc=none
+
+--===============BOUNDARY123456==
+Content-Type: text/plain; charset="utf-8"
+
+Dear Sarah,
+
+Please find attached the past due statement and remittance slip for Invoice INV-99102.
+Please open the attached PDF report immediately to verify payment allocation.
+
+Thank you,
+Invoicing Operations
+
+--===============BOUNDARY123456==
+Content-Type: application/octet-stream; name="Statement_Invoice_99102.pdf.exe"
+Content-Disposition: attachment; filename="Statement_Invoice_99102.pdf.exe"
+Content-Transfer-Encoding: base64
+
+TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAyAAAAHA+SA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABQRQAATAEDAAAAAAAAAAAAAAAAAAAA
+AAAA
+--===============BOUNDARY123456==--

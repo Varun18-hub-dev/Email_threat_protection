@@ -1,0 +1,239 @@
+{
+  "benchmark_metadata": {
+    "total_samples": 13,
+    "clean_cover_samples": 6,
+    "steganographic_samples": 7,
+    "evaluation_threshold": 0.4,
+    "timestamp": "2026-10-17T12:22:00Z"
+  },
+  "performance_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_positive_rate": 0.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": {
+      "true_positives": 7,
+      "false_positives": 0,
+      "true_negatives": 6,
+      "false_negatives": 0
+    }
+  },
+  "latency_profile_cpu": {
+    "mean_latency_ms": 24.68,
+    "p95_latency_ms": 30.75,
+    "hardware": "CPU (Intel / AMD x86_64, zero GPU required)"
+  },
+  "layer_contribution": {
+    "Layer A (Structural)": 2,
+    "Layer B (Spatial LSB)": 3,
+    "Layer C (JPEG Frequency)": 4,
+    "Layer D (Metadata/Entropy)": 2,
+    "Layer E (SRM Residuals)": 0
+  },
+  "sample_evaluations": [
+    {
+      "id": "clean_png_gradient",
+      "name": "clean_gradient.png",
+      "category": "Clean Gradient Cover (PNG)",
+      "ground_truth": "CLEAN",
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty": "MEDIUM",
+      "classification": "TN",
+      "latency_ms": 22.0,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "id": "clean_png_texture",
+      "name": "clean_texture.png",
+      "category": "Clean Photographic Texture (PNG)",
+      "ground_truth": "CLEAN",
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty": "MEDIUM",
+      "classification": "TN",
+      "latency_ms": 31.02,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "id": "clean_jpeg_q85",
+      "name": "clean_photo_q85.jpg",
+      "category": "Clean Camera JPEG with Benign EXIF",
+      "ground_truth": "CLEAN",
+      "threat_score": 0.389,
+      "threat_level": "MEDIUM",
+      "uncertainty": "MEDIUM",
+      "classification": "TN",
+      "latency_ms": 26.63,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[JPEG DCT] DCT AC coefficients violate Benford's Law (TVD = 0.443 >= 0.22) - unnatural frequency distribution"
+      ]
+    },
+    {
+      "id": "clean_jpeg_q70",
+      "name": "clean_compressed_q70.jpg",
+      "category": "Standard Lossy JPEG Q70",
+      "ground_truth": "CLEAN",
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty": "MEDIUM",
+      "classification": "TN",
+      "latency_ms": 19.18,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "id": "clean_bmp_gradient",
+      "name": "clean_logo.bmp",
+      "category": "Clean BMP Bitmap",
+      "ground_truth": "CLEAN",
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty": "MEDIUM",
+      "classification": "TN",
+      "latency_ms": 22.43,
+      "evidence_count": 1,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header"
+      ]
+    },
+    {
+      "id": "negative_control_high_entropy",
+      "name": "high_entropy_granite.png",
+      "category": "Natural High-Entropy Texture (FPR Control)",
+      "ground_truth": "CLEAN",
+      "threat_score": 0.0,
+      "threat_level": "BENIGN",
+      "uncertainty": "MEDIUM",
+      "classification": "TN",
+      "latency_ms": 27.92,
+      "evidence_count": 0,
+      "evidence_indicators": []
+    },
+    {
+      "id": "stego_png_lsb_80",
+      "name": "stego_lsb_p80.png",
+      "category": "Spatial LSB Steganography (Rate p=0.80)",
+      "ground_truth": "STEGO",
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty": "MEDIUM",
+      "classification": "TP",
+      "latency_ms": 30.57,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 36.07% (est. embedding rate: 98.8%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 37.48% (est. embedding rate: 100.0%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 35.50% (est. embedding rate: 97.2%)"
+      ]
+    },
+    {
+      "id": "stego_png_lsb_40",
+      "name": "stego_lsb_p40.png",
+      "category": "Spatial LSB Steganography (Rate p=0.40)",
+      "ground_truth": "STEGO",
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty": "MEDIUM",
+      "classification": "TP",
+      "latency_ms": 26.36,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 17.19% (est. embedding rate: 44.8%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 17.91% (est. embedding rate: 46.9%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 18.07% (est. embedding rate: 47.3%)"
+      ]
+    },
+    {
+      "id": "stego_bmp_lsb_60",
+      "name": "stego_bitmap_p60.bmp",
+      "category": "BMP Spatial LSB Steganography",
+      "ground_truth": "STEGO",
+      "threat_score": 0.8,
+      "threat_level": "CRITICAL",
+      "uncertainty": "MEDIUM",
+      "classification": "TP",
+      "latency_ms": 29.39,
+      "evidence_count": 4,
+      "evidence_indicators": [
+        "[Structural] Failed to decode BMP file header",
+        "[Spatial LSB] Red channel: RS Steganalysis divergence 49.69% (est. embedding rate: 100.0%)",
+        "[Spatial LSB] Green channel: RS Steganalysis divergence 83.34% (est. embedding rate: 100.0%)",
+        "[Spatial LSB] Blue channel: RS Steganalysis divergence 48.57% (est. embedding rate: 100.0%)"
+      ]
+    },
+    {
+      "id": "stego_png_polyglot_zip",
+      "name": "invoice_graphic_polyglot.png",
+      "category": "Structural Polyglot: Appended ZIP Archive",
+      "ground_truth": "STEGO",
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty": "MEDIUM",
+      "classification": "TP",
+      "latency_ms": 28.75,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded ZIP / OOXML Archive located at offset +0",
+        "[Structural] Detected 248 trailing bytes appended beyond PNG IEND chunk (Entropy: 7.42/8.0)"
+      ]
+    },
+    {
+      "id": "stego_jpeg_polyglot_pe",
+      "name": "receipt_scanner_polyglot.jpg",
+      "category": "Structural Polyglot: Appended PE Executable",
+      "ground_truth": "STEGO",
+      "threat_score": 0.85,
+      "threat_level": "CRITICAL",
+      "uncertainty": "MEDIUM",
+      "classification": "TP",
+      "latency_ms": 20.05,
+      "evidence_count": 3,
+      "evidence_indicators": [
+        "[Structural] Polyglot Indicator: Embedded PE Windows Executable / DLL located at offset +0",
+        "[Structural] Detected 276 trailing bytes appended beyond JPEG EOI marker (Entropy: 7.88/8.0)",
+        "[JPEG DCT] DCT AC coefficients violate Benford's Law (TVD = 0.433 >= 0.22) - unnatural frequency distribution"
+      ]
+    },
+    {
+      "id": "stego_jpeg_metadata_eval",
+      "name": "company_photo_exif_eval.jpg",
+      "category": "Metadata Exploitation: Embedded Executable Token",
+      "ground_truth": "STEGO",
+      "threat_score": 0.612,
+      "threat_level": "HIGH",
+      "uncertainty": "MEDIUM",
+      "classification": "TP",
+      "latency_ms": 18.63,
+      "evidence_count": 5,
+      "evidence_indicators": [
+        "[JPEG DCT] DCT AC coefficients violate Benford's Law (TVD = 0.403 >= 0.22) - unnatural frequency distribution",
+        "[Metadata/Entropy] Script execution token 'eval(' found in metadata tag 'Info:exif'",
+        "[Metadata/Entropy] Script execution token 'base64_decode' found in metadata tag 'Info:exif'",
+        "[Metadata/Entropy] Script execution token 'eval(' found in metadata tag 'EXIF:UserComment'",
+        "[Metadata/Entropy] Script execution token 'base64_decode' found in metadata tag 'EXIF:UserComment'"
+      ]
+    },
+    {
+      "id": "stego_jpeg_comment_payload",
+      "name": "jpeg_comment_stego.jpg",
+      "category": "JPEG Marker Concealment: Concealed Base64 Payload in COM Segment",
+      "ground_truth": "STEGO",
+      "threat_score": 0.612,
+      "threat_level": "HIGH",
+      "uncertainty": "MEDIUM",
+      "classification": "TP",
+      "latency_ms": 17.97,
+      "evidence_count": 2,
+      "evidence_indicators": [
+        "[JPEG DCT] DCT AC coefficients violate Benford's Law (TVD = 0.433 >= 0.22) - unnatural frequency distribution",
+        "[Metadata/Entropy] Embedded base64 payload (68 chars) discovered in metadata tag 'Info:comment'"
+      ]
+    }
+  ]
+}

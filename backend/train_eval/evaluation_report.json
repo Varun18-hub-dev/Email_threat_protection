@@ -1,0 +1,77 @@
+{
+  "model_version": "custom-fine-tuned-ml_artifacts",
+  "is_fallback": false,
+  "test_samples_count": 18,
+  "classes": [
+    "legitimate",
+    "phishing",
+    "bec"
+  ],
+  "macro_metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "pr_auc": 1.0
+  },
+  "weighted_metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0
+  },
+  "per_class_metrics": {
+    "legitimate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 6,
+      "pr_auc": 1.0
+    },
+    "phishing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 6,
+      "pr_auc": 1.0
+    },
+    "bec": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 6,
+      "pr_auc": 1.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "legitimate",
+      "phishing",
+      "bec"
+    ],
+    "matrix": [
+      [
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        6
+      ]
+    ]
+  },
+  "false_positive_rate": 0.0,
+  "inference_latency": {
+    "mean_ms": 357.72,
+    "p95_ms": 393.11
+  },
+  "resource_footprint": {
+    "memory_usage_mb": 721.43,
+    "device": "cpu"
+  }
+}

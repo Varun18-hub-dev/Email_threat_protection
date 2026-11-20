@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.vercel
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Datasets and Research Corpora (Never commit raw datasets or mailbox exports)
+data/
+backend/data/
+*.parquet
+*.tar.gz
+*.zip
+*.mbox
+*.eml_corpus/
+backend/app/ml_artifacts/*.safetensors
+backend/app/ml_artifacts/*.bin
+
+
+scratch/
+
+# Steganography research & artifacts (skipped from release)
+phase11_*
+phase12_*
+backend/train_eval/
+backend/app/services/forensics/steganography/cache.py
+backend/app/services/forensics/steganography/config.py
+backend/app/services/forensics/steganography/result.py
+backend/app/services/forensics/steganography/srnet.py
+backend/app/services/forensics/steganography/srnet_detector.py
+backend/tests/test_hybrid_stego.py
+backend/tests/test_stego_email_integration.py
+outputs/
+

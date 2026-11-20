@@ -1,0 +1,127 @@
+{
+  "evaluation_timestamp": "2026-10-18T15:12:05Z",
+  "model_version": "custom-fine-tuned-ml_artifacts",
+  "is_fallback": false,
+  "discrepancy_investigation_resolution": {
+    "root_cause": "The prior report accidentally combined numbers from two separate benchmarks into a single table column: Run A evaluated 600 binary samples on cross-source trec7, while Run B evaluated 180 samples (62 legit, 55 phish, 63 bec) from a synthetic 3-class split. Furthermore, the synthetic 3-class split contained template duplication leakage (* 15, * 20, * 50). This rigorous evaluation resolves the discrepancy by separating benchmarks, eliminating template leakage, and reporting exact sample counts.",
+    "reconciliation": {
+      "multiclass_test_samples": 225,
+      "binary_cross_source_samples": 1000
+    }
+  },
+  "multiclass_held_out_benchmark": {
+    "dataset_split": "clean_test.json (Deduplicated, zero-leakage)",
+    "sample_count": 225,
+    "class_distribution": {
+      "legitimate": 75,
+      "phishing": 75,
+      "bec": 75
+    },
+    "overall_metrics": {
+      "accuracy": 0.64,
+      "macro_precision": 0.471,
+      "macro_recall": 0.64,
+      "macro_f1": 0.5299,
+      "weighted_f1": 0.5299,
+      "false_positive_rate_on_legitimate": {
+        "rate": 0.04,
+        "numerator_false_positives": 3,
+        "denominator_total_legitimate": 75
+      },
+      "phishing_recall": 0.96,
+      "bec_recall": 0.0
+    },
+    "per_class_breakdown": {
+      "legitimate": {
+        "support": 75,
+        "precision": 0.9231,
+        "recall": 0.96,
+        "f1_score": 0.9412,
+        "pr_auc": 0.9809
+      },
+      "phishing": {
+        "support": 75,
+        "precision": 0.4898,
+        "recall": 0.96,
+        "f1_score": 0.6486,
+        "pr_auc": 0.9432
+      },
+      "bec": {
+        "support": 75,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "pr_auc": 0.8879
+      }
+    },
+    "confusion_matrix": {
+      "classes_order": [
+        "legitimate",
+        "phishing",
+        "bec"
+      ],
+      "matrix": [
+        [
+          72,
+          3,
+          0
+        ],
+        [
+          3,
+          72,
+          0
+        ],
+        [
+          3,
+          72,
+          0
+        ]
+      ]
+    },
+    "calibration_metrics": {
+      "brier_score": 0.2126,
+      "expected_calibration_error_ece": 0.2993,
+      "note": "Probabilities are direct softmax outputs from DistilBERT sequence classification head."
+    },
+    "cpu_inference_latency_ms": {
+      "sample_count": 225,
+      "warmup_runs": 5,
+      "mean": 373.2,
+      "median": 366.7,
+      "p95": 449.83,
+      "min": 215.91,
+      "max": 619.31
+    }
+  },
+  "binary_cross_source_benchmark": {
+    "dataset": "MeAJOR v2.0 trec7 (Zero overlap with trec5 training corpus)",
+    "sample_count": 1000,
+    "class_distribution": {
+      "benign_0": 500,
+      "phishing_1": 500
+    },
+    "metrics": {
+      "accuracy": 0.742,
+      "precision": 0.6754,
+      "recall": 0.932,
+      "f1_score": 0.7832,
+      "pr_auc": 0.8347,
+      "false_positive_rate_on_legitimate": {
+        "rate": 0.448,
+        "numerator_fp": 224,
+        "denominator_tn_plus_fp": 500
+      },
+      "confusion_matrix": {
+        "tn": 276,
+        "fp": 224,
+        "fn": 34,
+        "tp": 466
+      }
+    },
+    "cpu_inference_latency_ms": {
+      "mean": 359.76,
+      "median": 355.35,
+      "p95": 423.94
+    }
+  }
+}

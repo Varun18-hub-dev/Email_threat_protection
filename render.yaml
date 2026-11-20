@@ -1,0 +1,74 @@
+services:
+  # 1. FastAPI Web Backend
+  - type: web
+    name: sih26106-backend
+    env: python
+    region: oregon
+    plan: starter
+    rootDir: backend
+    buildCommand: "pip install --no-cache-dir -r requirements.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.4
+      - key: ENVIRONMENT
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: sih26106-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ENABLE_IN_APP_SCHEDULER
+        value: "false"
+      - key: FRONTEND_URL
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REDIRECT_URI
+        sync: false
+      - key: MS_GRAPH_CLIENT_ID
+        sync: false
+      - key: MS_GRAPH_CLIENT_SECRET
+        sync: false
+      - key: MS_GRAPH_REDIRECT_URI
+        sync: false
+
+  # 2. Dedicated Scheduler Worker
+  # Note: Render Background Workers require a paid instance type ($7/mo).
+  # If operating strictly on a $0 budget, set ENABLE_IN_APP_SCHEDULER=true on the web service
+  # and ping /health every 10 minutes via cron-job.org to keep the container awake.
+  - type: worker
+    name: sih26106-scheduler
+    env: python
+    region: oregon
+    plan: starter
+    rootDir: backend
+    buildCommand: "pip install --no-cache-dir -r requirements.txt"
+    startCommand: "python -m app.services.monitoring.scheduler_worker"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.4
+      - key: ENVIRONMENT
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: sih26106-db
+          property: connectionString
+      - key: MONITORING_DEFAULT_INTERVAL_MINUTES
+        value: "15"
+
+databases:
+  # 3. Persistent Managed PostgreSQL Database
+  - name: sih26106-db
+    region: oregon
+    plan: free
+    databaseName: email_threat_db
+    user: postgres
